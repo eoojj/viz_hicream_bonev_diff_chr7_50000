@@ -1,0 +1,26 @@
+group	label	showSelected1
+1	Cluster 101: 76/104 pixels shown, logFC 2.7 to 7.8, log10(p) 3.0 to 24.1	101
+1	Cluster 347: 869/1511 pixels shown, logFC -4.4 to 3.5, log10(p) 0.0 to 4.6	347
+1	Cluster 414: 268/360 pixels shown, logFC -2.9 to 5.1, log10(p) 0.0 to 5.2	414
+1	Cluster 590: 46/1585 pixels shown, logFC -3.7 to 5.0, log10(p) 0.0 to 9.4	590
+1	Cluster 711: 154/202 pixels shown, logFC -4.9 to 1.2, log10(p) 0.0 to 3.6	711
+1	Cluster 787: 160/2075 pixels shown, logFC -3.5 to 4.0, log10(p) 0.0 to 8.2	787
+1	Cluster 1005: 1000/1234 pixels shown, logFC -3.7 to 4.2, log10(p) 0.0 to 6.1	1005
+1	Cluster 1092: 504/504 pixels shown, logFC -2.9 to 5.8, log10(p) 0.0 to 7.3	1092
+1	Cluster 1210: 233/307 pixels shown, logFC -4.0 to 2.6, log10(p) 0.0 to 2.9	1210
+1	Cluster 1610: 306/2890 pixels shown, logFC -5.1 to 3.1, log10(p) 0.0 to 6.2	1610
+1	Cluster 1853: 295/626 pixels shown, logFC -1.4 to 5.9, log10(p) 0.1 to 26.7	1853
+1	Cluster 1908: 203/1779 pixels shown, logFC -3.7 to 1.7, log10(p) 0.0 to 8.1	1908
+1	Cluster 2816: 44/44 pixels shown, logFC 3.9 to 7.3, log10(p) 5.0 to 18.4	2816
+1	Cluster 3087: 193/214 pixels shown, logFC -2.9 to 4.9, log10(p) 0.0 to 4.0	3087
+1	Cluster 3112: 47/481 pixels shown, logFC -2.0 to 3.3, log10(p) 0.0 to 4.3	3112
+1	Cluster 3311: 35/35 pixels shown, logFC 1.7 to 5.3, log10(p) 0.6 to 5.2	3311
+1	Cluster 3352: 41/832 pixels shown, logFC -2.9 to 2.8, log10(p) 0.0 to 2.7	3352
+1	Cluster 3742: 115/117 pixels shown, logFC 1.8 to 6.5, log10(p) 0.5 to 16.0	3742
+1	Cluster 3943: 29/29 pixels shown, logFC 2.6 to 5.5, log10(p) 0.9 to 5.9	3943
+1	Cluster 4600: 21/21 pixels shown, logFC 2.1 to 3.1, log10(p) 3.6 to 13.3	4600
+1	Cluster 4982: 164/236 pixels shown, logFC -0.6 to 2.6, log10(p) 0.0 to 4.5	4982
+1	Cluster 4983: 101/101 pixels shown, logFC -0.2 to 2.8, log10(p) 0.2 to 4.8	4983
+1	Cluster 5358: 21/21 pixels shown, logFC -3.8 to -0.1, log10(p) 0.0 to 2.0	5358
+1	Cluster 5504: 21/21 pixels shown, logFC 1.0 to 4.6, log10(p) 0.4 to 5.3	5504
+1	Cluster 5552: 21/21 pixels shown, logFC 2.6 to 4.4, log10(p) 0.9 to 3.0	5552
